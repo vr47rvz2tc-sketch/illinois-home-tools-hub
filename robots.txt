@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/sitemap.xml
