@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="OcCXdqo1F-3c_XOh_QPNnz1Rz-q6fab1nTFhyRa6pG4" />
+<title>Illinois Frozen-Pipe &amp; Draft Finder (Thermal Camera Diagnostic) | Illinois Home Tools Hub</title>
+<meta name="description" content="Estimate frozen-pipe risk before an Illinois cold snap and see exactly where to scan for drafts and cold spots with a thermal camera.">
+<meta name="google-adsense-account" content="ca-pub-5984640919386511">
+<meta name="theme-color" content="#0b3d38">
+<link rel="canonical" href="https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/illinois-frozen-pipe-thermal-check.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Illinois Frozen-Pipe &amp; Draft Finder (Thermal Camera Diagnostic) | Illinois Home Tools Hub">
+<meta property="og:description" content="Estimate frozen-pipe risk before an Illinois cold snap and see exactly where to scan for drafts and cold spots with a thermal camera.">
+<meta property="og:url" content="https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/illinois-frozen-pipe-thermal-check.html">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<script src="./theme.js"></script>
+<link rel="stylesheet" href="./style.css">
+<style>
+.guide-top{margin-top:-48px;position:relative}
+.diag-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+@media(min-width:900px){.diag-layout{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+.field{margin-bottom:18px}.field>label,.field legend{display:block;font-weight:700;margin-bottom:6px;color:var(--heading)}
+.field select,.field input[type=number]{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.field fieldset{border:0;padding:0;margin:0;min-width:0}.field fieldset legend{padding:0}
+.checkline{display:flex;gap:10px;align-items:flex-start;margin:9px 0;line-height:1.4;cursor:pointer}
+input[type=checkbox]{width:19px;height:19px;flex:none;margin:2px 0 0;accent-color:#0d665c}
+.help{font-size:.85rem;color:var(--muted);margin:5px 0 0}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:16px 0}
+.metric{background:var(--soft);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:14px}
+.metric .label{display:block;font-size:.82rem;color:var(--muted);font-weight:700;margin-bottom:4px}
+.metric strong{display:block;font-size:1.2rem;line-height:1.3;color:var(--heading)}
+.metric.high,.metric.critical{border-left-color:#c24132}.metric.elevated{border-left-color:#c28b16}.metric.low{border-left-color:#23836b}
+#results h3{margin-top:24px}#results ul.checklist,#results ol.checklist{padding-left:0;list-style:none}
+#results .checklist li{margin-bottom:12px}
+.product{display:flex;flex-direction:column}
+.product .tier{font-size:.82rem;font-weight:750;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+.product.priority{border:2px solid var(--accent)}
+.product a.shop{display:inline-block;align-self:flex-start;margin-top:auto;background:#0d665c;color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700;min-height:44px}
+.product a.shop:hover{background:#084b43;color:#fff}
+.crosslinks{font-size:.9rem;color:var(--muted)}
+.zone-list{padding-bottom:16px}.error{color:var(--ink);font-weight:700}
+.product-toggle{margin-bottom:16px}
+@media print{.diag-form{display:none}.diag-layout{display:block}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Illinois Frozen-Pipe & Draft Finder (Thermal Camera Diagnostic)", "url": "https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/illinois-frozen-pipe-thermal-check.html", "description": "Estimate frozen-pipe risk before an Illinois cold snap and see exactly where to scan for drafts and cold spots with a thermal camera.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "en-US", "isAccessibleForFree": true}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Illinois Home Tools Hub", "item": "https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/"}, {"@type": "ListItem", "position": 2, "name": "Illinois Frozen-Pipe & Draft Finder (Thermal Camera Diagnostic)", "item": "https://vr47rvz2tc-sketch.github.io/illinois-home-tools-hub/illinois-frozen-pipe-thermal-check.html"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">IL</span>Illinois Home Tools Hub</a><div class="header-actions"><nav aria-label="Main navigation"><a href="./">All tools</a><a href="./#illinois">Illinois guide</a><a href="./about.html">About</a><a href="./contact.html">Contact</a></nav><button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false">Dark mode</button></div></div></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Free Illinois interactive DIY tool</p>
+<h1>Illinois Frozen-Pipe &amp; Draft Finder (Thermal Camera Diagnostic)</h1>
+<p>Enter tonight&#x27;s forecast and a few details about your home to estimate freeze risk, prepare your plumbing, and plan a thermal camera inspection.</p>
+<nav class="chips" aria-label="On this page"><a href="#diagnostic">Start here</a><a href="#products">Recommended products</a><a href="#sources">Sources</a></nav>
+</div></div>
+<div class="wrap">
+<section class="content" id="diagnostic" style="padding-top:36px">
+<p class="crosslinks"><a href="./">Illinois Home Tools Hub</a> · <a href="./#diagnostics">All self-diagnostics and DIY tools</a></p>
+<p class="disclosure"><strong>Affiliate disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. If you follow an Amazon link and make a purchase, this site may earn a commission at no additional cost to you.</p>
+<div class="diag-layout">
+<form class="card diag-form" id="diagnostic-form" aria-labelledby="inputs-heading">
+<h2 id="inputs-heading">Tell us about your situation</h2>
+<p class="help" style="margin-bottom:18px">Results update automatically. Your entries stay in your browser.</p>
+<div class="field"><label for="temp">Forecast outdoor low (°F)</label><input type="number" id="temp" name="temp" value="15" min="-40" max="80" step="1" required></div><div class="field"><label for="wind">Wind exposure</label><select id="wind" name="wind"><option value="sheltered">Sheltered — trees or nearby buildings</option><option value="normal" selected>Typical residential exposure</option><option value="exposed">Exposed — open fields or strong wind</option></select></div><div class="field"><label for="insulation">Foundation / crawlspace insulation</label><select id="insulation" name="insulation"><option value="good">Well insulated and air-sealed</option><option value="partial" selected>Partially insulated</option><option value="none">Uninsulated or open crawlspace vents</option></select></div><div class="field"><label for="pipes">Plumbing on exterior walls or in garage</label><select id="pipes" name="pipes"><option value="none">No — pipes are in conditioned interior space</option><option value="exterior" selected>Yes — some pipes on exterior walls</option><option value="garage">Yes — pipes in an unheated garage or crawlspace</option><option value="both">Yes — exterior walls and garage or crawlspace</option></select></div><div class="field"><label for="indoor">Indoor thermostat setting or setback (°F)</label><input type="number" id="indoor" name="indoor" value="68" min="35" max="85" step="1" required></div>
+<button type="reset">Reset to example inputs</button>
+</form>
+<div class="card" id="results" aria-live="polite" aria-atomic="false"><h2>Your results</h2><noscript><p>Enable JavaScript to use this interactive tool.</p></noscript></div>
+</div>
+<p class="help" style="margin-top:14px">This tool provides general educational guidance, not an on-site inspection or a substitute for professional diagnosis.</p>
+</section>
+
+<section class="content" id="products">
+<h2>Recommended products for your results</h2>
+<p class="group-intro">Suggestions change with your answers. These recommendations are based on published product information, not hands-on testing. Check Amazon for current pricing and availability, and confirm compatibility before buying.</p>
+<p class="disclosure"><strong>Affiliate disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.</p>
+
+<div class="grid3" id="product-grid">
+<article class="card product" id="product-topdon" data-product="topdon"><p class="tier">Product option</p><h3>TOPDON TC001 Thermal Imaging Camera for Android</h3><p>256 × 192 thermal camera for compatible Android phones and tablets. Use it to compare surface temperatures along exterior walls, pipes, and window frames. Not for iOS.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B0CL6PMTWK?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View TOPDON TC001 Thermal Imaging Camera for Android on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article><article class="card product" id="product-flir" data-product="flir"><p class="tier">Product option</p><h3>FLIR ONE Thermal Imaging Camera for iOS (Gen 3)</h3><p>Thermal camera for compatible iOS devices. Check the connector and supported phone models on the listing before ordering.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B071Z63RSL?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View FLIR ONE Thermal Imaging Camera for iOS (Gen 3) on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article><article class="card product" id="product-flir_android" data-product="flir_android"><p class="tier">Product option</p><h3>FLIR ONE Thermal Imaging Camera for Android USB-C (Gen 3)</h3><p>Alternative USB-C thermal camera for compatible Android devices. Confirm phone compatibility before ordering.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B071NZRJD6?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View FLIR ONE Thermal Imaging Camera for Android USB-C (Gen 3) on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article><article class="card product" id="product-heat" data-product="heat"><p class="tier">Product option</p><h3>MAXKOSKO 35 ft Self-Regulating Pipe Heating Cable Kit</h3><p>120V self-regulating heating cable with a thermostat, listed for outdoor metal and plastic pipes. Follow the manufacturer&#x27;s instructions for installation, insulation, and electrical protection.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B0DB5FMXXN?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View MAXKOSKO 35 ft Self-Regulating Pipe Heating Cable Kit on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article><article class="card product" id="product-foam" data-product="foam"><p class="tier">Product option</p><h3>Frost King Pre-Slit Polyethylene Foam Pipe Insulation</h3><p>Pre-slit foam sleeves that slow heat loss from exposed pipes. Match the sleeve to the pipe diameter and seal the seams.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B000BQLSBI?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View Frost King Pre-Slit Polyethylene Foam Pipe Insulation on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article><article class="card product" id="product-tempsensor" data-product="tempsensor"><p class="tier">Product option</p><h3>YoLink SpeakerHub and Two Temperature/Humidity Sensors Starter Kit</h3><p>Includes a hub and two temperature and humidity sensors for monitoring cold areas such as a crawlspace, garage, or basement. Set low-temperature alerts after pairing.</p><p class="why" hidden></p><a class="shop" href="https://www.amazon.com/dp/B0B4SDPTD3?tag=spoonershelpe-20" rel="sponsored noopener noreferrer" target="_blank" aria-label="View YoLink SpeakerHub and Two Temperature/Humidity Sensors Starter Kit on Amazon (affiliate link, opens in a new tab)">View on Amazon <span aria-hidden="true">&nbsp;↗</span></a></article>
+</div>
+</section>
+<section class="content prose"><h2>Getting a useful thermal scan</h2><p>Scan when there is a clear difference between indoor and outdoor temperatures, ideally at least 10–20°F. Keep the heating system operating normally. Shiny metal pipes can reflect surrounding temperatures, so compare several angles. Thermal imaging cannot see through walls or guarantee that a pipe is unfrozen.</p><p>Use only heat cable listed for your pipe material. Never overlap heat cable unless its manufacturer specifically permits it, and follow its instructions before covering it with insulation.</p></section>
+<section class="content prose" id="sources">
+<h2>Sources and further reading</h2>
+<ul><li><a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/winter-storm-safety.html" rel="noopener">American Red Cross: winter storm safety</a></li><li><a href="https://www.energy.gov/energysaver/detecting-air-leaks" rel="noopener">U.S. Department of Energy: detecting air leaks</a></li></ul>
+<p class="crosslinks">Other diagnostics and tools: <a href="./illinois-radon-moisture-check.html">Radon and basement moisture</a> · <a href="./illinois-smart-water-shutoff-check.html">Smart water shutoff</a> · <a href="./illinois-water-heater-diagnostic.html">Water heater diagnostic</a> · <a href="./illinois-obd2-winter-battery-check.html">Car battery and OBD2</a> · <a href="./illinois-diy-tool-recommender.html">DIY tool recommender</a></p>
+<p class="crosslinks"><a href="./">← Back to Illinois Home Tools Hub</a> · <a href="./#buying-guides">Illinois homeowner buying guides</a></p>
+</section>
+</div>
+</main>
+<footer><div class="wrap"><nav aria-label="Footer navigation"><a href="./">Illinois Home Tools Hub</a><a href="./about.html">About</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms</a><a href="./contact.html">Contact</a></nav>
+<p>Illinois Home Tools Hub is an independent, free educational resource. Results are estimates for planning purposes. Not affiliated with Ameren, any other utility, or any government agency.</p>
+<p>Affiliate disclosure: As an Amazon Associate I earn from qualifying purchases.</p>
+<p>© 2026 Illinois Home Tools Hub</p></div></footer>
+<script>
+const FIELDS=[{"id": "temp", "type": "number"}, {"id": "wind", "type": "select"}, {"id": "insulation", "type": "select"}, {"id": "pipes", "type": "select"}, {"id": "indoor", "type": "number"}];
+const PRODUCTS=["topdon", "flir", "flir_android", "heat", "foam", "tempsensor"];
+const NAMES={"topdon": "TOPDON TC001 Thermal Imaging Camera for Android", "flir": "FLIR ONE Thermal Imaging Camera for iOS (Gen 3)", "flir_android": "FLIR ONE Thermal Imaging Camera for Android USB-C (Gen 3)", "heat": "MAXKOSKO 35 ft Self-Regulating Pipe Heating Cable Kit", "foam": "Frost King Pre-Slit Polyethylene Foam Pipe Insulation", "tempsensor": "YoLink SpeakerHub and Two Temperature/Humidity Sensors Starter Kit"};
+
+function diagnose(v){
+ let s=0;
+ if(v.temp>32)s=0;
+ else if(v.temp>20)s=20;
+ else if(v.temp>10)s=35;
+ else if(v.temp>0)s=48;
+ else if(v.temp>-10)s=58;
+ else s=65;
+ if(v.temp<=35){
+   s+=({sheltered:0,normal:5,exposed:12})[v.wind];
+   s+=({good:0,partial:10,none:20})[v.insulation];
+   s+=({none:0,exterior:12,garage:18,both:23})[v.pipes];
+ }
+ if(v.indoor<55)s+=25;else if(v.indoor<60)s+=12;else if(v.indoor<65)s+=4;
+ if(v.temp>32 && v.indoor>=55)s=Math.min(s,15);
+ s=Math.min(100,s);
+ let level=s>=75?'Critical':s>=50?'High':s>=25?'Elevated':'Low';
+ if(v.temp<=20 && v.indoor<55)level='Critical';
+ const a=[];
+ if(level==='Critical')a.push('Act before temperatures fall. If the house cannot stay heated, shut off the main water supply and drain the plumbing, or arrange for someone to monitor the home.');
+ if(v.temp<=32||level!=='Low'){
+   a.push('Keep the thermostat at one steady temperature day and night. If you are away, keep the home at least 55°F; a higher setting gives exposed pipes more protection.');
+   a.push('Open cabinet doors under sinks on exterior walls so warm indoor air reaches the pipes. Move cleaners out of reach of children and pets.');
+   a.push('Disconnect garden hoses and close and drain indoor shutoffs for outdoor faucets.');
+ }else{
+   a.push('Disconnect garden hoses before the next freeze and check that outdoor faucet shutoffs work.');
+ }
+ if(level==='High'||level==='Critical')a.push('Let a faucet served by an exposed pipe drip slightly, where the water can drain safely.');
+ if(v.pipes!=='none')a.push('Insulate exposed pipes in '+({exterior:'exterior-wall cabinets and rim-joist areas',garage:'the garage or crawlspace',both:'exterior walls, the garage, and the crawlspace'})[v.pipes]+'. Add approved self-regulating heat cable where insulation alone is not enough.');
+ else a.push('Check pipe insulation near the main water entry and any unheated utility space.');
+ if(v.insulation!=='good')a.push('Seal air leaks at rim joists, foundation penetrations, and crawlspace openings. Do not block required combustion air or appliance vents.');
+ a.push('Locate the main water shutoff and make sure everyone in the household can close it.');
+ a.push('If a pipe freezes, open the faucet and warm the pipe gently with a hair dryer or warm towels, starting nearest the faucet. Never use an open flame. If you cannot find the frozen section or suspect a split pipe, shut off the water and call a plumber.');
+ const scan=[
+ 'Rim joists where the foundation meets the first floor, especially on the windward side.',
+ 'The point where the main water service enters the foundation.',
+ 'Window and exterior door frames, weatherstripping, and attic hatches.',
+ 'Outlets and switch plates on exterior walls, which can reveal air leakage around electrical boxes.'
+ ];
+ if(v.pipes==='exterior'||v.pipes==='both')scan.unshift('Pipes and the backs of sink cabinets on exterior walls.');
+ if(v.pipes==='garage'||v.pipes==='both')scan.unshift('Garage walls shared with the house, water heater connections, and exposed garage or crawlspace pipes.');
+ if(v.insulation!=='good')scan.push('Crawlspace access doors, foundation vents, and basement sill plates.');
+ scan.push('Compare suspicious areas with nearby normal surfaces. A thermal camera shows surface temperature, not air movement itself.');
+ return {metrics:[['Freeze-risk level',level,level.toLowerCase()],['Relative risk score',s+'/100',level.toLowerCase()]],
+ summary:'Forecast low '+v.temp+'°F with the thermostat at '+v.indoor+'°F. '+(level==='Low'?'Conditions are relatively favorable, but exposed pipes can still freeze during a longer cold spell.':'Protect vulnerable plumbing before the coldest part of the night.'),
+ sections:[{title:'Prevention checklist',items:a,ordered:true,check:true},{title:'Where to scan with a thermal camera',items:scan}],
+ rec:(level==='High'||level==='Critical')?['heat','foam','tempsensor','topdon','flir','flir_android']:['topdon','flir','flir_android','foam','tempsensor','heat']};
+}
+
+
+const form=document.getElementById('diagnostic-form');
+const results=document.getElementById('results');
+const productGrid=document.getElementById('product-grid');
+let showAll=false;
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function render(){
+ const v={};let invalid=null;
+ for(const f of FIELDS){
+   if(f.type==='checks'){v[f.id]=Array.from(form.querySelectorAll('input[name="'+f.id+'"]:checked')).map(x=>x.value);}
+   else{
+     const input=document.getElementById(f.id);
+     if(f.type==='number'){
+       v[f.id]=Number(input.value);
+       if(input.value.trim()===''||!input.checkValidity()||!Number.isFinite(v[f.id]))invalid=invalid||input;
+     }else v[f.id]=input.value;
+   }
+ }
+ if(invalid){
+   results.replaceChildren(el('h2','Check your inputs'),el('p','Enter a value from '+invalid.min+' to '+invalid.max+' for '+document.querySelector('label[for="'+invalid.id+'"]').textContent+'.','error'));
+   return;
+ }
+ const d=diagnose(v);
+ const frag=document.createDocumentFragment();
+ frag.append(el('h2','Your results'));
+ const metrics=el('div',undefined,'metrics');
+ d.metrics.forEach(m=>{const box=el('div',undefined,'metric '+m[2]);box.append(el('span',m[0],'label'),el('strong',m[1]));metrics.append(box);});
+ frag.append(metrics,el('p',d.summary));
+ d.sections.forEach(s=>{
+   frag.append(el('h3',s.title));
+   const list=el(s.ordered?'ol':'ul',undefined,s.check?'checklist':undefined);
+   s.items.forEach((item,i)=>{
+     const li=el('li');
+     if(s.check){const lab=el('label',undefined,'checkline');const cb=document.createElement('input');cb.type='checkbox';lab.append(cb,el('span',(s.ordered?(i+1)+'. ':'')+item));li.append(lab);}
+     else li.textContent=item;
+     list.append(li);
+   });
+   frag.append(list);
+ });
+ results.replaceChildren(frag);
+ const rec=d.rec||[];
+ const order=rec.concat(PRODUCTS.filter(k=>!rec.includes(k)));
+ order.forEach(k=>{
+   const c=document.getElementById('product-'+k);
+   if(!c)return;
+   const idx=rec.indexOf(k);
+   const tier=c.querySelector('.tier');
+   const why=c.querySelector('.why');
+   c.hidden=false;
+   c.classList.remove('priority');
+   why.hidden=true;
+   if(d.diy){
+     if(idx>=0){
+       const must=d.must.includes(k);
+       tier.textContent=must?'Must-have':'Nice-to-have';
+       c.classList.toggle('priority',must);
+       why.textContent='Why it matters: '+d.why[k];why.hidden=false;
+     }else{tier.textContent='Other project tool';c.hidden=!showAll;}
+   }else{
+     if((d.hide||[]).includes(k))c.hidden=true;
+     if(idx>=0&&idx<3){tier.textContent='Suggested for your results';c.classList.add('priority');}
+     else tier.textContent='Additional option';
+   }
+   productGrid.append(c);
+ });
+}
+form.addEventListener('input',render);
+form.addEventListener('change',render);
+form.addEventListener('submit',ev=>{ev.preventDefault();render();});
+form.addEventListener('reset',()=>setTimeout(render,0));
+const toggle=document.getElementById('show-all');
+if(toggle)toggle.addEventListener('click',()=>{showAll=!showAll;toggle.textContent=showAll?'Show only my recommended kit':'Show all DIY tools';toggle.setAttribute('aria-expanded',String(showAll));render();});
+render();
+
+</script>
+</body>
+</html>
